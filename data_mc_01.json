@@ -19,7 +19,7 @@
       "back_to": "",
       "audio": "assets/audio/I wok every day.mp3",
       "audioQuestion": "",
-      "answer": "",
+      "answer": "Seven days.",
       "Image": ""
     },
     {
@@ -45,7 +45,7 @@
       "back_to": "",
       "audio": "assets/audio/I exercise at a gym three times a week.mp3",
       "audioQuestion": "",
-      "answer": "",
+      "answer": "Three times a week.",
       "Image": ""
     },
      {
@@ -58,7 +58,7 @@
       "back_to": "",
       "audio": "assets/audio/I go running twice a week.mp3",
       "audioQuestion": "",
-      "answer": "",
+      "answer": "Twice a week.",
       "Image": ""
     },
       {
@@ -71,7 +71,7 @@
       "back_to": "",
       "audio": "assets/audio/And I always drink coffee with my meals.mp3",
       "audioQuestion": "",
-      "answer": "",
+      "answer": "Always.",
       "Image": ""
     }
 
